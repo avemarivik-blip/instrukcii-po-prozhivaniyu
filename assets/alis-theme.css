@@ -81,3 +81,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a9
 .page-body a.alis-video-original::after{content:'↗';font-size:15px}
 @media(max-width:640px){.page-body .alis-video{padding:11px;margin:16px auto 20px}.page-body .alis-video-short .alis-video-frame{max-width:285px}}
 @media print{.page-body .alis-video-frame{display:none}.page-body .alis-video{break-inside:avoid}}
+
+/* Brand banner 1600:500: show the entire image without cropping */
+.sheet>.cover.alis-identity-banner{
+  display:block;width:100%;height:auto;max-height:none;min-height:0;
+  object-fit:contain;object-position:center;background:#292929;
+  aspect-ratio:16/5;border-bottom:1px solid #e4e0d8;
+}
+/* Center videos like inline apartment photos */
+.page-body .alis-video{max-width:460px;width:100%;margin:24px auto!important;text-align:center;}
+.page-body .alis-video-label{text-align:center;}
+.page-body .alis-video-short .alis-video-frame{margin-inline:auto;}
+.page-body a.alis-video-original{margin:12px auto 0;}
+/* Matching, centered brand image in the footer of every apartment page */
+.page-body figure.alis-footer-banner{width:100%;max-width:550px;margin:26px auto 10px!important;text-align:center;}
+.page-body figure.alis-footer-banner>a{display:block;width:100%;text-decoration:none;}
+.page-body figure.alis-footer-banner img{display:block;width:100%!important;height:auto!important;max-width:100%;border-radius:11px;border:1px solid #e4e0d8;}
+@media(max-width:640px){
+ .sheet>.cover.alis-identity-banner{height:auto;max-height:none;min-height:0;}
+ .page-body .alis-video{max-width:100%;margin:20px auto!important;}
+ .page-body figure.alis-footer-banner{max-width:100%;margin:22px auto 9px!important;}
+}
