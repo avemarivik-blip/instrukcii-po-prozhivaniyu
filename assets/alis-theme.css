@@ -67,3 +67,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a9
 .page-body .alis-inline-glyph{display:inline-block;width:17px;height:17px;vertical-align:-3px;color:#485c48;margin-left:3px}
 @media(max-width:640px){.page-body .link-to-page a{gap:13px;padding:11px 13px}.page-body .link-to-page .alis-icon-box{flex-basis:40px;width:40px;height:40px;border-radius:10px}.page-body .link-to-page .alis-section-glyph{width:22px;height:22px}}
 @media print{.page-body .link-to-page a{break-inside:avoid}}
+
+/* Brand identity banner: keep the original logo artwork and its dark backing */
+.sheet>.cover.alis-identity-banner{display:block;width:100%;height:230px;max-height:230px;min-height:0;object-fit:contain;object-position:center;background:#2c2d2b;border-bottom:1px solid #e4e0d8}
+@media(max-width:640px){.sheet>.cover.alis-identity-banner{height:185px;max-height:185px}}
+/* Embedded tutorial videos */
+.page-body .alis-video{width:100%;max-width:100%;margin:20px auto 24px;padding:15px;border:1px solid #dfe6dc;background:#f2f5ef;border-radius:14px;white-space:normal}
+.page-body .alis-video-label{color:#485c48;font:700 12px/1.5 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;margin:1px 2px 12px}
+.page-body .alis-video-frame{width:100%;aspect-ratio:16/9;overflow:hidden;background:#1b201c;border-radius:10px}
+.page-body .alis-video-frame iframe{display:block;width:100%;height:100%;border:0}
+.page-body .alis-video-short .alis-video-frame{max-width:310px;aspect-ratio:9/16;margin:0 auto}
+.page-body a.alis-video-original{display:inline-flex;align-items:center;gap:8px;margin:12px 2px 0;font-size:13px;color:#485c48;text-underline-offset:3px}
+.page-body a.alis-video-original::after{content:'↗';font-size:15px}
+@media(max-width:640px){.page-body .alis-video{padding:11px;margin:16px auto 20px}.page-body .alis-video-short .alis-video-frame{max-width:285px}}
+@media print{.page-body .alis-video-frame{display:none}.page-body .alis-video{break-inside:avoid}}
