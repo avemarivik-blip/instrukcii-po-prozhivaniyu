@@ -102,3 +102,205 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a9
  .page-body .alis-video{max-width:100%;margin:20px auto!important;}
  .page-body figure.alis-footer-banner{max-width:100%;margin:22px auto 9px!important;}
 }
+
+
+/* ==== BEGIN ALIS CHRISTMAS SEASONAL DESIGN ==== */
+
+/* АПАРТАМЕНТЫ АЛИС • новогодняя тема 2026–27
+   Сменить тему: вернуть assets/alis-theme.css из ветки alis-design-ordinary-2026-12-06.
+   В этом файле нет контактов, кодов доступа и квартирных данных. */
+:root{
+ --alis-forest:#e7c68c;--alis-forest-deep:#fff0c9;
+ --alis-paper:#182328;--alis-sand:#101a20;
+ --alis-text:#f6f0e6;--alis-text-muted:#cbd0cc;
+ --alis-border:#79694f;--alis-highlight:#263132;
+ color-scheme:dark;
+}
+html{background:#101a20}
+body{
+ background:
+   radial-gradient(ellipse at 14% 9%,rgba(62,78,66,.31),transparent 40%),
+   radial-gradient(ellipse at 85% 55%,rgba(60,58,40,.22),transparent 46%),
+   linear-gradient(160deg,#111b22 0%,#101b1c 49%,#14221e 100%)!important;
+ color:#f6f0e6!important;
+}
+body::before{
+ content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.38;
+ background-image:
+  radial-gradient(circle,#fff7d9 0 1px,transparent 1.7px),
+  radial-gradient(circle,#edc98e 0 1px,transparent 2.2px),
+  radial-gradient(circle,#f5f1e7 0 1.3px,transparent 2.6px);
+ background-size:142px 178px,221px 267px,316px 248px;
+ background-position:13px 46px,88px 114px,175px 39px;
+ animation:alisSnowFloat 50s linear infinite;
+}
+@keyframes alisSnowFloat{to{background-position:13px 224px,88px 381px,175px 287px}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
+.site-top,.site-main,.footer{position:relative;z-index:1}
+.site-top{
+ padding-top:18px;
+ background:linear-gradient(180deg,#121b21 0%,#19252b 100%)!important;
+ border-color:#6c5e46!important;
+ box-shadow:0 12px 30px rgba(2,8,7,.2);
+ overflow:hidden;
+}
+.site-top::before{
+ content:"";position:absolute;inset:0 0 auto;height:106px;z-index:0;
+ background:url("alis-christmas-garland.svg") center top/auto 145px repeat-x;
+ pointer-events:none;opacity:.77;
+}
+.site-top .wrap{position:relative;z-index:1;max-width:970px;min-height:84px}
+.site-top .brand{color:#f3d9a8!important;font-family:Georgia,"Times New Roman",serif!important;letter-spacing:.13em!important;font-size:15px!important;font-weight:400!important;text-shadow:0 1px 9px #080c09}
+.site-top .brand .alis-logo{border:1px solid #cfae71!important;box-shadow:0 0 0 3px #d5b27913,0 6px 19px #0006!important}
+.site-top .navsmall{color:#eee2ce!important;letter-spacing:.03em}
+.site-main{max-width:980px!important;margin:26px auto 68px!important;}
+.sheet{
+ position:relative;isolation:isolate;
+ background:linear-gradient(155deg,#202d30 0%,#172428 38%,#142225 100%)!important;
+ border:1px solid #a0885b!important;
+ border-radius:21px!important;
+ box-shadow:0 20px 70px #0005,0 0 0 5px #ddbd7d08!important;
+ overflow:hidden;
+}
+.sheet::before{
+ content:"";position:absolute;top:0;left:0;right:0;height:215px;
+ z-index:2;pointer-events:none;
+ background:url("alis-christmas-garland.svg") center top/100% auto no-repeat;
+ opacity:.92;
+}
+.sheet>.cover.alis-identity-banner{
+ width:100%;height:auto!important;max-height:none!important;
+ aspect-ratio:16/5;object-fit:contain!important;background:#222324!important;
+ border-bottom:1px solid #a78d60!important;
+}
+.sheet>.topline{
+ color:#e5c181!important;letter-spacing:.26em!important;
+ padding:30px 28px 0!important;font-size:12px!important;
+ text-shadow:0 0 16px #f4bf6726;
+}
+.sheet>.site-title{
+ color:#f6d7a4!important;
+ font-family:Georgia,"Times New Roman",serif!important;
+ font-weight:400!important;
+ font-size:clamp(34px,5.1vw,49px)!important;
+ letter-spacing:.012em!important;
+ margin-top:12px!important;
+ text-shadow:0 2px 15px #0004;
+}
+.sheet>.site-subtitle{color:#e9e2d6!important;font-size:15px!important}
+.sheet>.content-wrap{padding:31px clamp(22px,6vw,65px) 48px!important}
+.page-body{max-width:850px;margin:auto;color:#f1ece4!important;font-size:16px!important;line-height:1.75!important}
+.page-body p,.page-body li,.page-body section,.page-body div{color:inherit}
+.page-body p{color:#f2eee6!important}
+.page-body strong{color:#f5dcad;font-weight:650}
+.page-body h1,.page-body h2,.page-body h3,.page-body h4{
+ color:#f3d3a0!important;font-family:Georgia,"Times New Roman",serif!important;
+ font-weight:400!important;
+}
+.page-body h1{font-size:clamp(26px,4vw,32px)}
+.page-body a:not(.link-to-page a){color:#f2d3a0!important;text-decoration-color:#c5a26c;text-underline-offset:4px}
+.page-body a:not(.link-to-page a):hover{color:#fff3d4!important}
+.page-body hr{border:0!important;border-bottom:1px solid #a88b5d77!important;margin:29px 0!important}
+.page-body mark,.page-body mark.highlight-yellow_background,.page-body mark.highlight-orange_background{
+ color:#f9edda!important;background:#4b4838!important;
+ border-radius:5px!important;padding:2px 4px!important;
+}
+.page-body .link-to-page{margin:12px 0!important}
+.page-body .link-to-page a{
+ color:#f4ead6!important;
+ background:linear-gradient(120deg,rgba(37,49,47,.97),rgba(22,33,37,.97))!important;
+ border:1px solid #9a845e!important;
+ box-shadow:inset 0 1px 0 #f3deb317,0 4px 17px #0002!important;
+ border-radius:13px!important;
+ min-height:70px;
+ padding:13px 18px!important;
+ position:relative;overflow:hidden;
+ transition:border-color .16s,background .16s,transform .16s!important;
+}
+.page-body .link-to-page a::before{
+ content:"";position:absolute;top:-3px;left:12px;right:12px;height:7px;
+ background:linear-gradient(90deg,transparent 2%,#fff5dc87 24%,#f0e7d28e 45%,transparent 80%);
+ filter:blur(4px);pointer-events:none;
+}
+.page-body .link-to-page a:hover{
+ background:linear-gradient(120deg,#354138,#223236)!important;
+ border-color:#e4c18b!important;transform:translateY(-1px)!important;
+}
+.page-body .link-to-page .alis-icon-box{
+ color:#f5cf94!important;background:linear-gradient(155deg,#2c3b38,#15252a)!important;
+ border:1px solid #bc9864!important;border-radius:12px!important;
+}
+.page-body .link-to-page .alis-link-label{color:#f3eadc!important}
+.page-body .link-to-page .alis-link-arrow{border-color:#e5bc7e!important}
+.page-body .link-to-page .alis-section-glyph{color:#f4d0a0!important}
+.page-body .alis-inline-glyph{color:#e9c58d!important}
+.page-body blockquote,.page-body .callout,.page-body aside.callout{
+ color:#f1e9db!important;background:#273434!important;
+ border:1px solid #937a53!important;border-radius:11px!important;
+}
+.page-body blockquote{border-left:3px solid #e8c68a!important}
+.page-body table{color:#f2eee7;border-color:#857457!important}
+.page-body td,.page-body th{border-color:#817052!important}
+.page-body th,.page-body .simple-table-header-color{background:#2a3a37!important;color:#f6d9a8!important}
+.page-body code,.page-body .code{background:#2d3734!important;color:#f6d9a8!important}
+.page-body img:not(.icon){border:1px solid #b8a17888!important;border-radius:12px!important;box-shadow:0 8px 26px #0002}
+.page-body figure.image{margin:20px auto 27px!important;text-align:center}
+.page-body figure img{height:auto;max-width:100%}
+.page-body figcaption{color:#d7c6a9!important}
+.page-body .alis-video{
+ color:#f3e7d4!important;background:linear-gradient(145deg,#27332f,#1e2b2d)!important;
+ border:1px solid #9a8159!important;
+ box-shadow:0 5px 25px #0002!important;
+ max-width:490px!important;text-align:center!important;border-radius:15px!important;
+}
+.page-body .alis-video-label{color:#edcd98!important;letter-spacing:.13em!important}
+.page-body .alis-video-frame{border:1px solid #7d6a4e!important}
+.page-body a.alis-video-original{color:#f0d09e!important;justify-content:center}
+.page-body figure.alis-footer-banner{padding:4px;border:1px solid #aa8f5d;border-radius:13px}
+.page-body figure.alis-footer-banner img{border:0!important;box-shadow:none!important;border-radius:10px!important}
+.return{
+ color:#f2d2a0!important;background:#223232!important;border:1px solid #967b54!important;
+ border-radius:11px!important;padding:9px 14px!important;
+}
+.footer{
+ color:#d5c3a5!important;font-family:Georgia,"Times New Roman",serif!important;
+ font-size:13px!important;letter-spacing:.035em;
+ text-align:center;
+ padding:35px 20px 55px!important;
+}
+.footer::after{
+ content:"✦  ✧  ✦";display:block;margin:12px auto 0;color:#eac68b;
+ letter-spacing:1.2em;opacity:.75;
+}
+@media(min-width:840px){
+ .sheet>.content-wrap{padding-left:70px!important;padding-right:70px!important}
+ .page-body .link-to-page a{min-height:76px}
+}
+@media(max-width:640px){
+ .site-top{padding-top:10px}
+ .site-top::before{height:80px;background-size:auto 116px}
+ .site-top .wrap{min-height:70px;padding:12px 14px!important}
+ .site-top .brand{font-size:11px!important;letter-spacing:.055em!important}
+ .site-top .navsmall{font-size:10px!important}
+ .site-main{margin:16px auto 36px!important;padding:0 10px!important}
+ .sheet{border-radius:16px!important}
+ .sheet::before{height:116px;background-size:100% auto}
+ .sheet>.topline{padding:22px 15px 0!important;font-size:10px!important}
+ .sheet>.site-title{font-size:clamp(29px,9vw,38px)!important;margin:8px 12px 0!important}
+ .sheet>.site-subtitle{font-size:13px!important;margin:8px 14px 0!important}
+ .sheet>.content-wrap{padding:24px 18px 34px!important}
+ .page-body{font-size:15px!important}
+ .page-body .link-to-page a{min-height:65px;padding:11px 12px!important}
+ .page-body .alis-video{max-width:100%!important}
+ .footer{font-size:12px!important}
+}
+@media print{
+ :root{color-scheme:light}
+ html,body{background:white!important;color:#232323!important}
+ body::before,.site-top::before,.sheet::before{display:none!important}
+ .site-main,.sheet{background:white!important;color:#222!important;border:0!important;box-shadow:none!important}
+ .page-body,.page-body p,.page-body li{color:#222!important}
+ .page-body strong,.page-body h1,.page-body h2,.page-body h3{color:#354836!important}
+}
+
+/* ==== END ALIS CHRISTMAS SEASONAL DESIGN ==== */
