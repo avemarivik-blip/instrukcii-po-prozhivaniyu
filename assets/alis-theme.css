@@ -440,3 +440,93 @@ body::after {
   .site-top::after,.sheet::before,.page-body .link-to-page a::after {display:none!important}
 }
 /* ==== END ALIS LUSH SPRUCE + SMALL SNOWCAPS ==== */
+
+
+/* ==== PHOTO-REALISTIC FIR FROM APPROVED ALIS CHRISTMAS VISUAL ==== */
+/* Replaces procedural wireframe needles with real-looking needles and small snow caps.
+   Artwork is stored locally in assets/alis-fir-photographic.webp, not an external image. */
+.site-top::after {
+  content:"";display:block;
+  position:absolute;left:0;top:0;right:auto;bottom:auto;
+  width:clamp(245px,27vw,400px);height:188px;
+  background:url("alis-fir-photographic.webp") left top/100% auto no-repeat!important;
+  opacity:1!important;z-index:1!important;
+  pointer-events:none;
+  transform:none!important;
+  -webkit-mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 45%,transparent 94%);
+  mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 45%,transparent 94%);
+}
+.site-top .wrap::after {
+  content:"";display:block;
+  position:absolute;right:-130px;top:-27px;left:auto;
+  width:clamp(245px,27vw,400px);height:188px;
+  background:url("alis-fir-photographic.webp") left top/100% auto no-repeat;
+  transform:scaleX(-1);
+  transform-origin:center;
+  opacity:1;z-index:-1;
+  pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 45%,transparent 94%);
+  mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 45%,transparent 94%);
+}
+/* Hero: one leaf-covered corner on each side, mirror the opposite corner.
+   The Christmas lights remain in their own overlay above the banner. */
+.sheet::before {
+  content:"";
+  display:block;
+  position:absolute;
+  top:0;left:0;right:auto;bottom:auto;
+  width:clamp(240px,36%,385px);
+  height:208px!important;
+  background:url("alis-fir-photographic.webp") left top/100% auto no-repeat!important;
+  background-size:100% auto!important;
+  pointer-events:none!important;
+  opacity:.98!important;
+  z-index:3!important;
+  -webkit-mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 48%,transparent 97%);
+  mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 48%,transparent 97%);
+}
+.sheet::after {
+  content:"";
+  display:block;
+  position:absolute;
+  top:0;right:0;left:auto;bottom:auto;
+  width:clamp(240px,36%,385px);
+  height:208px;
+  background:url("alis-fir-photographic.webp") left top/100% auto no-repeat;
+  transform:scaleX(-1);
+  opacity:.98;
+  pointer-events:none;
+  z-index:3;
+  -webkit-mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 48%,transparent 97%);
+  mask-image:radial-gradient(ellipse 99% 100% at 0% 0%,#000 0%,#000 48%,transparent 97%);
+}
+.sheet>.topline::before{
+  content:"";
+  display:block;
+  position:absolute;
+  top:0;left:0;right:0;height:95px;
+  background:url("alis-christmas-lights.svg") center top/100% auto no-repeat;
+  opacity:.87;
+  pointer-events:none;
+  z-index:4;
+}
+@media(min-width:1350px){
+  .site-top .wrap::after{right:-185px}
+}
+@media(max-width:850px){
+  .site-top::after{width:205px;height:114px;top:-8px}
+  .site-top .wrap::after{width:205px;height:114px;right:-58px;top:-15px;opacity:.85}
+  .sheet::before,.sheet::after{width:35%;height:128px!important}
+  .sheet>.topline::before{height:56px}
+}
+@media(max-width:520px){
+  .site-top::after{width:155px;height:88px;top:-8px;opacity:.78!important}
+  .site-top .wrap::after{width:155px;height:88px;right:-24px;top:-12px;opacity:.63}
+  .sheet::before,.sheet::after{width:38%;height:85px!important;opacity:.85!important}
+  .sheet>.topline::before{height:46px}
+}
+@media print{
+  .site-top::after,.site-top .wrap::after,.sheet::before,.sheet::after,
+  .sheet>.topline::before{display:none!important}
+}
+/* ==== END PHOTO-REALISTIC FIR ==== */
