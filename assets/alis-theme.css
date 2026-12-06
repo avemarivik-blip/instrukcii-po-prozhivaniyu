@@ -672,3 +672,38 @@ body::after {
  .site-main::after {display:none!important;}
 }
 /* ==== END ALIS REALISTIC DECOR ==== */
+
+
+/* ==== CORRECTION: gifts should blend into background and never cover footer logo ==== */
+/* The original gift WebP has a darker rectangular backing. A soft radial alpha
+   mask fades that backing on all four sides without affecting the rest of the site. */
+.site-main::after{
+  right:-105px!important;
+  bottom:-66px!important;
+  width:clamp(235px,23vw,320px)!important;
+  height:250px!important;
+  background-image:url("alis-gifts-bottom-right.webp")!important;
+  background-position:right bottom!important;
+  background-size:contain!important;
+  background-repeat:no-repeat!important;
+  -webkit-mask-image:radial-gradient(ellipse 73% 72% at 56% 57%,#000 38%,rgba(0,0,0,.98) 50%,rgba(0,0,0,.64) 73%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 73% 72% at 56% 57%,#000 38%,rgba(0,0,0,.98) 50%,rgba(0,0,0,.64) 73%,transparent 100%)!important;
+  filter:drop-shadow(0 10px 24px rgba(0,0,0,.14))!important;
+  pointer-events:none!important;
+}
+@media(min-width:1450px){
+  .site-main::after{right:-136px!important;}
+}
+@media(max-width:850px){
+  .site-main::after{
+    right:-34px!important;bottom:-73px!important;
+    width:235px!important;height:196px!important;
+  }
+}
+@media(max-width:520px){
+  .site-main::after{
+    right:-1px!important;bottom:-92px!important;
+    width:165px!important;height:137px!important;
+  }
+}
+/* ==== END CORRECTION: NATURAL GIFTS BLEND ==== */
