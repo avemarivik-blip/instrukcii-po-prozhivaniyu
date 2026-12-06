@@ -530,3 +530,145 @@ body::after {
   .sheet>.topline::before{display:none!important}
 }
 /* ==== END PHOTO-REALISTIC FIR ==== */
+
+
+/* ==== ALIS: REALISTIC SNOWY FIR + ORGANIC SNOW + GIFTS, DECEMBER 2026 ==== */
+/* High-resolution transparent foliage, independent natural corners. No visible crop edge. */
+.site-top {
+  position:relative!important;
+  overflow:hidden!important;
+}
+.site-top::before {
+  z-index:3!important; /* warm string lights stay over the branches */
+  pointer-events:none!important;
+}
+.site-top::after {
+  content:"";
+  display:block!important;
+  position:absolute!important;
+  inset:0 0 auto 0!important;
+  width:100%!important;
+  height:205px!important;
+  background-image:url("alis-fir-left-final.webp"),url("alis-fir-right-final.webp")!important;
+  background-position:left top,right top!important;
+  background-size:clamp(240px,27vw,455px) auto,clamp(240px,27vw,455px) auto!important;
+  background-repeat:no-repeat,no-repeat!important;
+  opacity:.99!important;
+  transform:none!important;
+  filter:none!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  z-index:2!important;
+  pointer-events:none!important;
+}
+.site-top .wrap {position:relative!important;z-index:4!important;}
+.site-top .wrap::after {content:none!important;display:none!important;}
+/* Position both fir sprites precisely in the two corners of the banner,
+   not relative to the narrower header wrap (which previously offset the right bough). */
+.sheet {position:relative!important;}
+.sheet::before,.sheet::after {
+  content:"";
+  position:absolute!important;
+  display:block!important;
+  top:0!important;
+  bottom:auto!important;
+  width:clamp(155px,32%,325px)!important;
+  height:166px!important;
+  background-position:left top!important;
+  background-size:100% auto!important;
+  background-repeat:no-repeat!important;
+  transform:none!important;
+  opacity:.98!important;
+  filter:none!important;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 55%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 55%,transparent 100%)!important;
+  z-index:3!important;
+  pointer-events:none!important;
+}
+.sheet::before {
+  left:0!important;right:auto!important;
+  background-image:url("alis-fir-left-final.webp")!important;
+}
+.sheet::after {
+  right:0!important;left:auto!important;
+  background-image:url("alis-fir-right-final.webp")!important;
+}
+.sheet>.topline::before {
+  z-index:4!important;
+  pointer-events:none!important;
+}
+/* Real snow texture rather than a solid CSS stroke, from the approved visualization. */
+.page-body .link-to-page a {overflow:hidden!important;position:relative!important;}
+.page-body .link-to-page a::before {content:none!important;display:none!important;}
+.page-body .link-to-page a::after {
+  content:""!important;display:block!important;
+  position:absolute!important;
+  top:-13px!important;
+  left:6px!important;
+  right:6px!important;
+  bottom:auto!important;
+  width:auto!important;
+  height:38px!important;
+  transform:none!important;
+  background-image:url("alis-snow-realistic.webp")!important;
+  background-position:center top!important;
+  background-repeat:no-repeat!important;
+  background-size:100% 100%!important;
+  clip-path:none!important;
+  -webkit-clip-path:none!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  opacity:.98!important;
+  filter:drop-shadow(0 1px 1.5px rgba(235,245,239,.32))!important;
+  z-index:2!important;
+  pointer-events:none!important;
+}
+/* One arrangement of gift boxes at the bottom RIGHT corner, outside the reading area. */
+.site-main {position:relative!important;overflow:visible!important;}
+.site-main::before {content:none!important;display:none!important;}
+.site-main::after {
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  top:auto!important;
+  bottom:-79px!important;
+  left:auto!important;
+  right:-118px!important;
+  width:clamp(255px,31vw,420px)!important;
+  height:315px!important;
+  background:url("alis-gifts-bottom-right.webp") right bottom/contain no-repeat!important;
+  transform:none!important;
+  opacity:1!important;
+  filter:none!important;
+  z-index:3!important;
+  pointer-events:none!important;
+}
+/* Ensure readability and mobile touch targets remain unobstructed. */
+@media(max-width:850px) {
+  .site-top::after {
+    height:142px!important;
+    background-size:clamp(170px,30vw,260px) auto,clamp(170px,30vw,260px) auto!important;
+  }
+  .sheet::before,.sheet::after {height:118px!important;width:33%!important;}
+  .site-main::after {right:-28px!important;bottom:-75px!important;width:285px!important;height:223px!important;}
+}
+@media(max-width:520px) {
+  .site-top::after {
+    height:86px!important;
+    background-size:132px auto,132px auto!important;
+    opacity:.91!important;
+  }
+  .sheet::before,.sheet::after {width:37%!important;height:83px!important;opacity:.86!important;}
+  .page-body .link-to-page a::after {height:32px!important;top:-11px!important;left:5px!important;right:5px!important;}
+  .site-main {margin-bottom:140px!important;}
+  .site-main::after {
+    right:-8px!important;bottom:-100px!important;
+    width:190px!important;height:147px!important;
+    opacity:.98!important;
+  }
+}
+@media print {
+ .site-top::after,.sheet::before,.sheet::after,.page-body .link-to-page a::after,
+ .site-main::after {display:none!important;}
+}
+/* ==== END ALIS REALISTIC DECOR ==== */
