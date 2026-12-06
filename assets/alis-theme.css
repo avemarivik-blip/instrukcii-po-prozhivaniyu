@@ -304,3 +304,79 @@ body::before{
 }
 
 /* ==== END ALIS CHRISTMAS SEASONAL DESIGN ==== */
+
+
+/* ==== START SNOW-DUSTED SPRUCE BRANCHES + GOLD STARS (DEC 2026) ==== */
+/* Transparent SVG branches frame the hero. All text/images/videos remain accessible. */
+body {
+ background:
+   url("alis-golden-stars.svg") center top / max(100%, 990px) auto repeat-y,
+   radial-gradient(ellipse at 14% 9%,rgba(62,78,66,.31),transparent 40%),
+   radial-gradient(ellipse at 85% 55%,rgba(60,58,40,.22),transparent 46%),
+   linear-gradient(160deg,#111b22 0%,#101b1c 49%,#14221e 100%)!important;
+}
+.site-main { overflow:visible; isolation:isolate; }
+.site-main::before,
+.site-main::after {
+ content:"";position:absolute;display:block;
+ top:-48px;
+ width:clamp(260px,28vw,370px);
+ height:320px;
+ background:url("alis-snowy-spruce.svg") 0 0/contain no-repeat;
+ filter:drop-shadow(0 10px 15px rgba(0,0,0,.35));
+ z-index:5;pointer-events:none;
+ opacity:.98;
+}
+.site-main::before { left:-205px; }
+.site-main::after { right:-205px; transform:scaleX(-1); }
+/* Gently falling white flakes in the margins, also visibly falling over the evergreens. */
+body::after {
+ content:"";
+ display:block;
+ position:fixed;inset:0;
+ z-index:10;
+ pointer-events:none;
+ background-image:
+  radial-gradient(circle,#fffef7 0 1.5px,transparent 2.3px),
+  radial-gradient(circle,#f1f8f2 0 1.1px,transparent 2px),
+  radial-gradient(circle,#fff8e9 0 2.3px,transparent 3.2px);
+ background-size:153px 199px,229px 283px,357px 337px;
+ background-position:0 0,68px 63px,175px 90px;
+ opacity:.52;
+ -webkit-mask-image:linear-gradient(to right,#000 0%,#000 14%,transparent 35%,transparent 65%,#000 86%,#000 100%);
+ mask-image:linear-gradient(to right,#000 0%,#000 14%,transparent 35%,transparent 65%,#000 86%,#000 100%);
+ animation:alisSnowOnSpruce 26s linear infinite;
+}
+@keyframes alisSnowOnSpruce {
+ from {background-position:0 -330px,68px -420px,175px -610px}
+ to {background-position:45px 470px,17px 480px,145px 535px}
+}
+@media(min-width:1500px) {
+ .site-main::before{left:-252px}
+ .site-main::after{right:-252px}
+}
+@media(max-width:850px) {
+ .site-main::before,.site-main::after {
+  top:-22px;width:210px;height:176px;
+  opacity:.86;filter:drop-shadow(0 5px 8px #0005);
+ }
+ .site-main::before{left:-98px}
+ .site-main::after{right:-98px}
+ body::after{opacity:.34}
+}
+@media(max-width:520px) {
+ .site-main::before,.site-main::after {
+  top:-10px;width:157px;height:130px;opacity:.72;
+ }
+ .site-main::before{left:-73px}
+ .site-main::after{right:-73px}
+ body::after{opacity:.22}
+}
+@media(prefers-reduced-motion:reduce) {
+ body::after{animation:none}
+}
+@media print {
+ .site-main::before,.site-main::after,body::after {display:none!important}
+ body {background:white!important}
+}
+/* ==== END SNOW-DUSTED SPRUCE BRANCHES + GOLD STARS ==== */
