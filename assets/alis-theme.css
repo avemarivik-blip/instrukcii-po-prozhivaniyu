@@ -380,3 +380,63 @@ body::after {
  body {background:white!important}
 }
 /* ==== END SNOW-DUSTED SPRUCE BRANCHES + GOLD STARS ==== */
+
+
+/* ==== ALIS LUSH SPRUCE + SMALL SNOWCAPS • 06.12.2026 ==== */
+/* Replace only the old line-art garland; preserve stars, snow animation, all copy and guides. */
+.site-top::before {
+  background:url("alis-christmas-lights.svg") center top / 100% auto no-repeat !important;
+  opacity:.9 !important;height:110px!important;
+  z-index:1!important;pointer-events:none;
+}
+.site-top::after {
+  content:"";display:block;position:absolute;inset:0 0 auto;
+  height:180px;
+  background:url("alis-lush-fir-frame.svg") center top / 100% auto no-repeat;
+  pointer-events:none;opacity:.97;z-index:1;
+}
+.site-top .wrap{position:relative;z-index:2;}
+.sheet::before {
+  background-image:url("alis-lush-fir-frame.svg"),url("alis-christmas-lights.svg") !important;
+  background-position:center top,center top !important;
+  background-size:100% auto,100% auto !important;
+  background-repeat:no-repeat,no-repeat !important;
+  height:205px!important;opacity:.96!important;z-index:2!important;
+  pointer-events:none!important;
+}
+/* Old sharp line-drawn lateral decorations removed; the photo-dense foliage is now in the corners. */
+.site-main::before,.site-main::after {display:none!important}
+/* Snow along the very top of the quick-link cards: small and softly irregular, not over the label. */
+.page-body .link-to-page a {
+  position:relative;overflow:hidden;
+}
+.page-body .link-to-page a::before {
+  content:"";top:-1px!important;left:12px!important;right:12px!important;height:3px!important;
+  background:linear-gradient(90deg,transparent 0%,#fff5dc77 18%,#fff3d4aa 50%,transparent 100%)!important;
+  filter:blur(1px)!important;
+}
+.page-body .link-to-page a::after {
+  content:"";display:block;
+  position:absolute;top:-.5px;left:8px;right:9px;
+  height:9px;z-index:2;
+  background:linear-gradient(180deg,#fffefa 0%,#f2f5ee 55%,#c9d8d1 82%,transparent 100%);
+  -webkit-clip-path:polygon(0 17%,4% 19%,8% 5%,12% 25%,16% 9%,21% 28%,25% 19%,29% 42%,34% 25%,39% 29%,44% 15%,49% 35%,54% 17%,58% 10%,63% 28%,68% 12%,73% 33%,78% 16%,82% 30%,87% 14%,92% 20%,96% 8%,100% 20%,100% 85%,0 85%);
+  clip-path:polygon(0 17%,4% 19%,8% 5%,12% 25%,16% 9%,21% 28%,25% 19%,29% 42%,34% 25%,39% 29%,44% 15%,49% 35%,54% 17%,58% 10%,63% 28%,68% 12%,73% 33%,78% 16%,82% 30%,87% 14%,92% 20%,96% 8%,100% 20%,100% 85%,0 85%);
+  opacity:.88;pointer-events:none;
+}
+@media(min-width:1200px){
+  .sheet::before{height:225px!important}
+}
+@media(max-width:640px){
+  .site-top::before{height:74px!important}
+  .site-top::after{height:90px;opacity:.92}
+  .sheet::before{height:104px!important;opacity:.90!important}
+  .page-body .link-to-page a::after{height:7px;left:7px;right:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-top::after,.sheet::before{transition:none!important}
+}
+@media print{
+  .site-top::after,.sheet::before,.page-body .link-to-page a::after {display:none!important}
+}
+/* ==== END ALIS LUSH SPRUCE + SMALL SNOWCAPS ==== */
